@@ -31,7 +31,7 @@ I help startups and small businesses turn ideas into shipped products. I just co
 | Project | What it does | Stack |
 | --- | --- | --- |
 | **[Gumreel](https://gumreel.ai)** | Turns any ecommerce product URL into a research-backed short-form video ad, from brief to storyboard to finished video. Built for the Runway API Hackathon. | Next.js · Supabase · Clerk · Anthropic · Runway · Seedance · Stripe |
-| **[ShopWell](https://shopwell-extension.com/)** | Free Chrome extension using on-device AI to flag allergens and unsafe ingredients for people with chronic conditions (POTS, ME/CFS, Celiac). Fully private, local processing. | Chrome AI · Node.js · Google Cloud Functions |
+| **[ShopWell](https://github.com/beausterling/shop-well-extension)** | Free Chrome extension using on-device AI to flag allergens and unsafe ingredients for people with chronic conditions (POTS, ME/CFS, Celiac). Fully private, local processing. | Chrome AI · Node.js · Google Cloud Functions |
 | **[Moon Rhythms](https://moonrhythms.io/)** | Wellness app with real-time moon tracking and Swiss Ephemeris birth charts. Becoming a personalized life coach and relationship advisor. | Next.js · React Native · Supabase · Swiss Ephemeris |
 | **[InBound Ready](https://inboundready.com/)** | AI receptionist that answers business calls 24/7, books appointments, and routes urgent calls with natural conversation. | Vapi · Next.js · TypeScript · Supabase · n8n |
 | **[VibeCheck-It](https://vibecheckit.com/)** | Messaging analysis platform that helps people understand their communication patterns across channels. | Vite · React · TypeScript · OpenAI · Supabase |
