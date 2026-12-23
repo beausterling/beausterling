@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Beau Sterling 👋</h1>
 <p align="center">
-  <b>Creative AI Engineer & App Developer</b><br/>
-  I build and ship full-stack web + mobile prototypes <i>fast</i>, and I make films with AI.
+  <b>Creative AI Engineer</b><br/>
+  I make videos with AI and build the tools behind them.
 </p>
 
 <p align="center">
@@ -16,13 +16,12 @@
 
 ### About me
 
-I help startups and small businesses turn ideas into shipped products. I just completed a 6-month full-stack web and mobile development bootcamp at **Nucamp**, and I'm currently enrolled in the **Google UX Design Professional Certificate** to pair clean engineering with thoughtful design.
+I studied film at the University of Washington, and now I make spec ads and short films with generative AI. I also build the tools I wish I had in the edit. I work with coding agents every day and review what they write.
 
-- 🔭 **Currently building:** [Moon Rhythms](https://moonrhythms.io/), a wellness app that syncs self-care routines with lunar cycles (my Nucamp honors project)
-- 🌱 **Currently learning:** UX research and design through the Google UX Design certificate
-- ⚡ **What I do best:** go from idea to working prototype in days, not months
-- 💬 **Ask me about:** shipping MVPs fast, AI integration, and AI filmmaking
-- 📫 **Reach me:** beaujsterling@gmail.com
+- 🎬 **Making:** one portfolio film a month as a Junior Creative Partner at Quixotic Shorts
+- 🔭 **Building:** [Splainer](https://splainer.video) and [Gumreel](https://gumreel.ai), two AI video products with paid plans
+- 🎓 **Training:** Nucamp Full Stack Web & Mobile Development (June 2026), Frontend Simplified, and the Google UX Design certificate (in progress)
+- 💼 **Open to:** remote or Seattle roles in creative technology, generative media and applied AI
 
 ---
 
@@ -30,20 +29,24 @@ I help startups and small businesses turn ideas into shipped products. I just co
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| **[Splainer](https://splainer.video)** | Writes, voices and animates a 15 to 60 second explainer video for any business, in a style designed for that brand. | Next.js · Claude · HyperFrames · GSAP · ElevenLabs · Modal · Stripe |
 | **[Gumreel](https://gumreel.ai)** | Turns any ecommerce product URL into a research-backed short-form video ad, from brief to storyboard to finished video. Built for the Runway API Hackathon. | Next.js · Supabase · Clerk · Anthropic · Runway · Seedance · Stripe |
+| **[open-lip-sync](https://github.com/beausterling/open-lip-sync)** | Puts a talking cartoon mouth on any video, photo or drawing, driven by any voice file. Runs offline. | Python · Whisper · MediaPipe · OpenCV |
+| **[YT Clip](https://github.com/beausterling/yt-clip)** | Chrome extension that downloads or clips YouTube audio and video between two timestamps. | JavaScript · Node.js · yt-dlp · FFmpeg |
+| **[drip](https://github.com/beausterling/drip-ai-water-usage)** | Live meter for how much water your AI coding agent uses, with sources for every estimate. | Python · SQLite |
+| **[retail-agent-evals](https://github.com/beausterling/retail-agent-evals)** | A product-research agent with a 20-case offline eval suite. | Claude Agent SDK · TypeScript |
 | **[ShopWell](https://github.com/beausterling/shop-well-extension)** | Free Chrome extension using on-device AI to flag allergens and unsafe ingredients for people with chronic conditions (POTS, ME/CFS, Celiac). Fully private, local processing. | Chrome AI · Node.js · Google Cloud Functions |
-| **[Moon Rhythms](https://moonrhythms.io/)** | Wellness app with real-time moon tracking and Swiss Ephemeris birth charts. Becoming a personalized life coach and relationship advisor. | Next.js · React Native · Supabase · Swiss Ephemeris |
-| **[InBound Ready](https://inboundready.com/)** | AI receptionist that answers business calls 24/7, books appointments, and routes urgent calls with natural conversation. | Vapi · Next.js · TypeScript · Supabase · n8n |
-| **[VibeCheck-It](https://vibecheckit.com/)** | Messaging analysis platform that helps people understand their communication patterns across channels. | Vite · React · TypeScript · OpenAI · Supabase |
 
-➡️ **[See all 10 projects on my portfolio](https://beausterling.xyz/projects)**
+➡️ **[See all my projects on my portfolio](https://beausterling.xyz/projects)**
 
 ---
 
 ### AI film work
 
-When I'm not shipping apps, I create AI-generated films, spec ads, and short stories, exploring how generative tools change visual storytelling.
+AI-generated films and spec ads. The ads here are speculative work, not commissions.
 
+- [GenHQ Spec Ad](https://vimeo.com/1231162092) — a man is struck by lightning into a papercraft world (Seedance 2.5, Higgsfield, Magnific, ElevenLabs, Suno)
+- [The Wetlands Conservancy Spec Ad](https://vimeo.com/1217060889) — 33 seconds celebrating Oregon's wetlands (Seedance 2.0, Magnific, Suno, Topaz)
 - [Meta Spec Ad](https://vimeo.com/1162367981) — speculative ad for AR headphones (Veo 3.1, Kling 3.0, Suno, ElevenLabs, Magnific)
 - [AI Kid](https://youtu.be/gqr2en_76M8) — movie trailer on the rapid progression of AI image generation
 - [Liés Ensemble](https://youtube.com/shorts/J4i_dJcWq3I) — short film, a love story (GenHQ competition)
@@ -71,11 +74,4 @@ When I'm not shipping apps, I create AI-generated films, spec ads, and short sto
 
 ---
 
-### GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=beausterling&show_icons=true&hide_border=true&theme=tokyonight" alt="Beau's GitHub stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=beausterling&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" height="165"/>
-</p>
-
-<p align="center"><i>Open to freelance work and collaborations. Have a project in mind? <a href="https://beausterling.xyz/#contact">Let's talk.</a></i></p>
+<p align="center"><i>Open to full-time roles and freelance work. <a href="https://beausterling.xyz/#contact">Let's talk.</a></i></p>
